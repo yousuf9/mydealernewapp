@@ -1,0 +1,6 @@
+{
+  "name": "JH Dealer Performance Portal — Adani Cement",
+  "description": "Minimalist dealer performance intelligence portal for Adani Cement (ACC & Ambuja) Jharkhand dealers featuring executive scorecards, scheme tracking, payout projections, growth simulator, AI coach, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

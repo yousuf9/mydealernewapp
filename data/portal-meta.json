@@ -1,0 +1,53 @@
+{
+  "title": "JH Dealer Performance Portal",
+  "version": "Latest-data build",
+  "workbook": "MASTER JH MIS RECORDS.xlsx",
+  "snapshot": "2026-11-23",
+  "dealerCount": 2138,
+  "growthRates": [
+    2,
+    3,
+    4
+  ],
+  "qdThresholds": [
+    0,
+    30,
+    100,
+    250,
+    500,
+    700,
+    1000,
+    1500,
+    2500
+  ],
+  "qdRates": {
+    "ACC": [
+      0,
+      2,
+      2.25,
+      2.5,
+      2.75,
+      3,
+      3.25,
+      3.5,
+      4
+    ],
+    "ACL": [
+      0,
+      2.25,
+      2.5,
+      2.75,
+      3,
+      3.25,
+      3.5,
+      3.75,
+      4.25
+    ]
+  },
+  "sourceSheets": [
+    "MIS  ACC",
+    "MIS ACL",
+    "MILES & SMILES",
+    "M&S  Tracker"
+  ]
+}
